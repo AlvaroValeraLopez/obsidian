@@ -1,0 +1,7 @@
+# Vault root is also the working tree of this template repo.
+# Ignore EVERYTHING by default and explicitly allow the few paths we publish.
+/*
+
+!/.gitignore
+!/README.md
+!/themes/
